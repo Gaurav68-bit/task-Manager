@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <h1>Task Manager</h1>
+
+      <div class="theme-toggle">
+        <span>🌞</span>
+        <div class="toggle-btn"></div>
+        <span>🌙</span>
+      </div>
+    </header>
+
+    <!-- Task Form -->
+    <section class="task-form-section">
+      <h2>Create Task</h2>
+
+      <form class="task-form">
+        <input type="text" placeholder="Enter task title">
+
+        <select>
+          <option>Select Category</option>
+          <option>Work</option>
+          <option>Study</option>
+          <option>Personal</option>
+        </select>
+
+        <button>Add Task</button>
+      </form>
+    </section>
+
+    <!-- Search and Filter -->
+    <section class="filter-section">
+      <input type="text" placeholder="Search tasks...">
+
+      <select>
+        <option>All</option>
+        <option>Work</option>
+        <option>Study</option>
+        <option>Personal</option>
+      </select>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-section">
+      <div class="stat-card">
+        <h3>Total</h3>
+        <p>12</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Completed</h3>
+        <p>7</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Pending</h3>
+        <p>5</p>
+      </div>
+    </section>
+
+    <!-- Task List -->
+    <section class="task-list-section">
+      <h2>Your Tasks</h2>
+
+      <div class="task-list">
+
+        <div class="task-card">
+          <div class="task-info">
+            <h3>Complete JavaScript Assignment</h3>
+            <p>Category: Study</p>
+          </div>
+
+          <div class="task-actions">
+            <button class="edit">Edit</button>
+            <button class="complete">Complete</button>
+            <button class="delete">Delete</button>
+          </div>
+        </div>
+
+        <div class="task-card completed">
+          <div class="task-info">
+            <h3>Read DOM Concepts</h3>
+            <p>Category: Work</p>
+          </div>
+
+          <div class="task-actions">
+            <button class="edit">Edit</button>
+            <button class="complete">Complete</button>
+            <button class="delete">Delete</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Event Propagation Demo -->
+    <section class="event-demo">
+      <h2>Event Propagation Demo</h2>
+
+      <div class="grandparent">
+        Grandparent
+        <div class="parent">
+          Parent
+          <button class="child-btn">Child Button</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browser Rendering Pipeline -->
+    <section class="pipeline-section">
+      <h2>Browser Rendering Pipeline</h2>
+
+      <div class="pipeline">
+
+        <div class="box">HTML</div>
+        <span>↓</span>
+        <div class="box">Parsing</div>
+        <span>↓</span>
+        <div class="box">Tokenization</div>
+        <span>↓</span>
+        <div class="box">DOM Tree</div>
+
+        <div class="parallel">
+          <div class="box">CSS</div>
+          <span>↓</span>
+          <div class="box">CSSOM Tree</div>
+        </div>
+
+        <span>↓</span>
+        <div class="box final">Render Tree</div>
+
+      </div>
+    </section>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
